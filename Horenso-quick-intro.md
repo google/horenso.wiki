@@ -31,10 +31,12 @@ Run the `hrs` script.
     # If you use a Japanese keyboard layout
     cd hrs && ./hrs
 
-After you start `hrs`, simply start typing using the strategy described below. For instance, to type 日本語, enter the characters `jxj k;d wkr` (no spaces).
+After you start `hrs`, simply start typing using the strategy described [here](https://github.com/google/horenso/wiki/Finding-codes). For instance, to type 日本語, enter the characters `jxj k;d wkr` (no spaces).
 
 When you have already typed the first two characters of a code (e.g. "kd"), the possible characters you can type to finish the code are displayed on a keyboard image at the bottom of the terminal:
 
 ![Horenso input screen](https://raw.githubusercontent.com/google/horenso/master/sample.png)
 
 Press Alt+Q to quit.
+
+Once you have confirmed you can enter 日本語 and 楽, see the [finding codes page](https://github.com/google/horenso/wiki/Finding-codes).
