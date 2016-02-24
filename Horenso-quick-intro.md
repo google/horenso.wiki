@@ -22,14 +22,14 @@ Anyone that knows the on-yomi for the kanji they want to enter and knows vaguely
 
 Copy it to your system:
 
-    git clone sso://user/matvore/chkn hrs
+    git clone https://github.com/google/horenso.git
 
 Run the `hrs` script.
 
     # If you use a US keyboard layout
-    cd hrs && HORENSO_KB_LAYOUT=enu ./hrs
+    cd horenso && HORENSO_KB_LAYOUT=enu ./hrs
     # If you use a Japanese keyboard layout
-    cd hrs && ./hrs
+    cd horenso && ./hrs
 
 After you start `hrs`, simply start typing using the strategy described [here](https://github.com/google/horenso/wiki/Finding-codes). For instance, to type 日本語, enter the characters `jxj k;d wkr` (no spaces).
 
