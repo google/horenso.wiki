@@ -4,6 +4,8 @@ Horenso (ほー連想) is a Japanese and Chinese input system for speakers of Ja
 
 What makes Horenso different from other direct-to-Kanji input systems is the codes are both easy to remember and easy to find.
 
+You can see Horenso in action typing [Japanese](https://www.youtube.com/watch?v=HyS-QgPbiEw) and [Chinese](https://www.youtube.com/watch?v=lubfuBun_zE)
+
 ##Why should I use Horenso?
 
 * You can improve or maintain your hand-writing and reading ability while using the system
